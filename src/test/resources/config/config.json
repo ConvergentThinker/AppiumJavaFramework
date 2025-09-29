@@ -1,0 +1,38 @@
+{
+  "android": {
+    "platformName": "Android",
+    "automationName": "UiAutomator2",
+    "appiumServerUrl": "http://127.0.0.1:4723",
+    "deviceName": "Android Emulator",
+    "platformVersion": "13.0",
+    "appPackage": "com.example.app",
+    "appActivity": "com.example.app.MainActivity",
+    "noReset": false,
+    "fullReset": false,
+    "newCommandTimeout": 300,
+    "implicitWaitTimeout": 10,
+    "explicitWaitTimeout": 20
+  },
+  "ios": {
+    "platformName": "iOS",
+    "automationName": "XCUITest",
+    "appiumServerUrl": "http://127.0.0.1:4723",
+    "deviceName": "iPhone 14 Simulator",
+    "platformVersion": "16.0",
+    "bundleId": "com.example.app",
+    "noReset": false,
+    "fullReset": false,
+    "newCommandTimeout": 300,
+    "implicitWaitTimeout": 10,
+    "explicitWaitTimeout": 20
+  },
+  "reporting": {
+    "extentReportPath": "src/test/resources/reports/ExtentReport.html",
+    "screenshotPath": "src/test/resources/reports/screenshots/",
+    "enableScreenshots": true
+  },
+  "logging": {
+    "logLevel": "INFO",
+    "logFile": "logs/automation.log"
+  }
+}

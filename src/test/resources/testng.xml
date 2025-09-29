@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="AppiumTestSuite" parallel="false">
+    
+    <parameter name="platform" value="android" />
+    
+    <test name="SampleTests" preserve-order="true">
+        <classes>
+            <class name="com.automation.tests.SampleTest">
+                <methods>
+                    <include name="verifyFrameworkSetup" />
+                    <include name="sampleAppInteractionTest" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+</suite>
